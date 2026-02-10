@@ -1,0 +1,37 @@
+Group D
+For Banking Application
+1. Introduction
+1.1 Purpose
+The purpose of this SRS is to describe the requirements of the Online Banking Application, including functional, non-functional, system, user, and interface requirements.
+This document defines how users will perform online banking operations securely using a web/mobile interface powered by a backend built in modern technologies (Spring Boot or equivalent).
+1.2 Scope
+The Online Banking Application provides:
+Account registration and login
+Viewing account details and balances
+Money transfers (within bank & other banks)
+Beneficiary management
+Viewing and downloading account statements
+Customer support
+Admin management functionalities
+Product Functions
+The system provides:
+User onboarding & authentication
+Account viewing and management
+Fund transfers & payment services
+Transaction history & downloadable statements
+Alert notifications
+Admin dashboard for monitoring
+ 
+Assignments Based on Service Functionality
+ 
+Member	Service / Microservice	Responsibilities Summary
+Member 1	User Management Service	Manage user profiles, registration, metadata
+Member 2	Authentication & Authorization Service	Handle login, JWT/OAuth, security policies
+Member 3	Account Management Service	Manage account details, balances, account creation
+Member 4	Transaction Service	Implement fund transfers, payment processing
+Member 5	Beneficiary Management Service	Manage beneficiaries, approval workflows
+Member 6	Notification Service	Send alerts for transactions, account activity
+Member 7	Statement Service	Generate, store, retrieve download-ready statements
+Member 8	Admin & Monitoring Service	Admin dashboard, system monitoring, user management
+ 
+ 
